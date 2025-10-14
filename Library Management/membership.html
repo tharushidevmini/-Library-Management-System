@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership - Gampaha Library</title>
+    <link rel="stylesheet" href="membership.css">
+    <script src="membership.js" defer></script>
+</head>
+<body>
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Library Logo">
+            <h1>Gampaha Library</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Corner buttons -->
+        <div class="auth-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="signup.html" class="btn signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Introduction -->
+    <section class="introduction">
+        <h2>Join Gampaha Library</h2>
+        <p>Become a member to enjoy full access to our vast library resources, exclusive events, and a welcoming community of readers.</p>
+    </section>
+
+    <!-- Membership Plans -->
+    <section class="plans">
+        <h2>Membership Plans</h2>
+        <div class="plans-grid">
+            <div class="plan-card">
+                <h3>Free Plan</h3>
+                <p class="price">LKR 0 / month</p>
+                <ul>
+                    <li>5 books per month</li>
+                    <li>Access to reading areas</li>
+                    <li>Basic online resources</li>
+                </ul>
+                <button class="btn join-btn" data-plan="free">Join Now</button>
+            </div>
+            <div class="plan-card">
+                <h3>Standard Plan</h3>
+                <p class="price">LKR 1,500 / month</p>
+                <ul>
+                    <li>15 books per month</li>
+                    <li>30-day borrowing period</li>
+                    <li>Access to e-books & journals</li>
+                    <li>Free Wi-Fi</li>
+                </ul>
+                <button class="btn join-btn" data-plan="standard">Join Now</button>
+            </div>
+            <div class="plan-card">
+                <h3>Premium Plan</h3>
+                <p class="price">LKR 3,000 / month</p>
+                <ul>
+                    <li>Unlimited borrowing</li>
+                    <li>Access to exclusive events</li>
+                    <li>Priority study room access</li>
+                    <li>Full digital library access</li>
+                </ul>
+                <button class="btn join-btn" data-plan="premium">Join Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <h2>Benefits of Membership</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <img src="images/borrowbooks.jpg" alt="Borrow Books">
+                <h3>Borrow Books</h3>
+                <p>Access thousands of books across all genres.</p>
+            </div>
+            <div class="benefit-card">
+                <img src="images/ebook.jpg" alt="E-books">
+                <h3>E-books & Journals</h3>
+                <p>Explore our digital library from anywhere.</p>
+            </div>
+            <div class="benefit-card">
+                <img src="images/event.jpg" alt="Events">
+                <h3>Workshops & Events</h3>
+                <p>Join exclusive workshops and book events.</p>
+            </div>
+            <div class="benefit-card">
+                <img src="images/studybook.jpg" alt="Study Rooms">
+                <h3>Study Rooms & Wi-Fi</h3>
+                <p>Enjoy quiet study spaces and free Wi-Fi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Join -->
+    <section class="how-to-join">
+        <h2>How to Join</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <h3>Step 1</h3>
+                <p>Fill out the online registration form below.</p>
+            </div>
+            <div class="step">
+                <h3>Step 2</h3>
+                <p>Pay the membership fee (if applicable).</p>
+            </div>
+            <div class="step">
+                <h3>Step 3</h3>
+                <p>Receive your member ID and start exploring!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration">
+        <h2>Register for Membership</h2>
+        <div class="form-container">
+            <div class="form-content">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+                <label for="plan">Membership Plan</label>
+                <select id="plan" required>
+                    <option value="free">Free Plan (LKR 0 / month)</option>
+                    <option value="standard">Standard Plan (LKR 1,500 / month)</option>
+                    <option value="premium">Premium Plan (LKR 3,000 / month)</option>
+                </select>
+                <button class="btn submit-btn">Register Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="faqs">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>How many books can I borrow?</h3>
+                <p>It depends on your plan: Free (5 books/month), Standard (15 books/month), Premium (unlimited).</p>
+            </div>
+            <div class="faq-item">
+                <h3>What happens if I return a book late?</h3>
+                <p>A late fee of LKR 50 per day will be charged after the due date.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I access e-books without a membership?</h3>
+                <p>Basic e-books are available with the Free Plan, but full access requires Standard or Premium.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <h2>Ready to Start Your Journey?</h2>
+        <button class="btn join-now-btn">Join Now</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <p>Address: Railway Rd , Gampaha</p>
+                <p>Phone: (033-2242596)</p>
+                <p>Email: info@gampahalibrary.com</p>
+            </div>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Gampaha Library. All rights reserved.</p>
+    </footer>
+</body>
+</html>

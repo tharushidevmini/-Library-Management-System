@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - Gampaha Library</title>
+    <link rel="stylesheet" href="books.css">
+    <script src="books.js" defer></script>
+</head>
+<body>
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Library Logo">
+            <h1>Gamapaha Library</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Corner buttons -->
+        <div class="auth-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="signup.html" class="btn signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="search-bar">
+            <input type="text" placeholder="Search books by title, author, or category" id="search-input">
+            <button class="btn search-btn">Search</button>
+        </div>
+    </section>
+
+    <!-- Filters / Categories -->
+    <section class="filters">
+        <h2>Categories</h2>
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="fiction">Fiction</button>
+            <button class="category-btn" data-category="science">Science</button>
+            <button class="category-btn" data-category="technology">Technology</button>
+            <button class="category-btn" data-category="history">History</button>
+            <button class="category-btn" data-category="kids">Kids</button>
+            <button class="category-btn" data-category="magazines">Magazines</button>
+        </div>
+        <div class="sort-options">
+            <label for="sort">Sort by:</label>
+            <select id="sort">
+                <option value="new">New Arrivals</option>
+                <option value="popular">Popular</option>
+                <option value="a-z">A–Z</option>
+                <option value="z-a">Z–A</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- Book Grid -->
+    <section class="book-grid-section">
+        <h2>Our Collection</h2>
+        <div class="book-grid" id="book-grid">
+            <!-- Books will be populated dynamically via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="featured-books">
+        <h2>Featured Books</h2>
+        <div class="book-grid">
+            <div class="book-card">
+                <img src="images/book1.jpg" alt="Featured Book 1">
+                <h3>Pride and Prejudice</h3>
+                <p>Author: Jane Austen</p>
+                <div class="rating">★★★★☆</div>
+                <p>Love and society in 1800s England.</p>
+                <button class="btn borrow-btn">Borrow Now</button>
+                <button class="btn wishlist-btn">Add to Wishlist</button>
+            </div>
+            <div class="book-card">
+                <img src="images/book2.jpg" alt="Featured Book 2">
+                <h3>The Lord of the Rings</h3>
+                <p>Author: J.R.R. Tolkien</p>
+                <div class="rating">★★★★★</div>
+                <p>Epic adventure of friendship and courage.</p>
+                <button class="btn borrow-btn">Borrow Now</button>
+                <button class="btn wishlist-btn">Add to Wishlist</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pagination -->
+    <section class="pagination">
+        <button class="btn prev-btn" disabled>Previous</button>
+        <span id="page-info">Page 1 of 3</span>
+        <button class="btn next-btn">Next</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <p>Address: Railway Rd , Gampaha</p>
+                <p>Phone: (033-2242596)</p>
+                <p>Email: info@gampahalibrary.com</p>
+            </div>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Gampaha Library. All rights reserved.</p>
+    </footer>
+</body>
+</html>

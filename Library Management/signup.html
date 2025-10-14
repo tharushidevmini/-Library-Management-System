@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Gampaha Library</title>
+    <link rel="stylesheet" href="signup.css">
+    <script src="signup.js" defer></script>
+</head>
+<body style="background-image: url('images/background.jpg');">
+    <!-- Header / Navigation Bar -->
+    <header>
+        <div class="logo">
+            <img src="images/logo.png" alt="Library Logo">
+            <h1>Gampaha Library</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- Corner buttons -->
+        <div class="auth-buttons">
+            <a href="login.html" class="btn login-btn">Login</a>
+            <a href="signup.html" class="btn signup-btn">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Signup Form -->
+    <section class="signup-form">
+        <div class="form-container">
+            <h2>Sign Up</h2>
+            <div class="form-content">
+                <label for="name">Full Name</label>
+                <div class="input-group">
+                    <img src="images/user.jpg" alt="User Icon">
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+                <label for="email">Email Address</label>
+                <div class="input-group">
+                    <img src="images/email1.jpg" alt="Email Icon">
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <label for="phone">Phone Number (Optional)</label>
+                <div class="input-group">
+                    <img src="images/phone1.jpg" alt="Phone Icon">
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+                <label for="password">Password</label>
+                <div class="input-group">
+                    <img src="images/pw.jpg" alt="Password Icon">
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <label for="confirm-password">Confirm Password</label>
+                <div class="input-group">
+                    <img src="images/pw.jpg" alt="Password Icon">
+                    <input type="password" id="confirm-password" placeholder="Confirm your password" required>
+                </div>
+                <button class="btn submit-btn">Register</button>
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="contact-info">
+                <p>Address: Railway Rd , Gampaha</p>
+                <p>Phone: (033-2242596)</p>
+                <p>Email: info@gampahalibrary.com</p>
+            </div>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2025 Gampaha Library. All rights reserved.</p>
+    </footer>
+</body>
+</html>
